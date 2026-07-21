@@ -9,7 +9,7 @@ tek dosya olarak çalışır; aynı anda birden fazla hesabı yönetebilir.
 
 ## Kurulum
 
-Önerilen yol: resmi kurulum aracı (`calistir`) — repoyu çeker, bilgilerinizi
+Önerilen yol: resmi kurulum aracı (`calistir`), repoyu çeker, bilgilerinizi
 sorar ve botu kendisi başlatır.
 
 Elle kurulum:
@@ -26,10 +26,10 @@ node bot.cjs
 
 Tüm ayarlar `bilgiler.yml` dosyasındadır:
 
-- `server` — sunucu adresi ve sürümü (`version: auto` önerilir)
-- `bots` — hesaplar: kullanıcı adı, şifre, oyun modu, home
-- `commands` — girişte otomatik gönderilecek komutlar (login, mod seçimi vb.)
-- `timing` — bekleme süreleri (varsayılanlar çoğu sunucu için uygundur)
+- `server` -> sunucu adresi ve sürümü (`version: auto` önerilir)
+- `bots` -> hesaplar: kullanıcı adı, şifre, oyun modu, home
+- `commands` -> girişte otomatik gönderilecek komutlar (login, mod seçimi vb.)
+- `timing` -> bekleme süreleri (varsayılanlar çoğu sunucu için uygundur)
 
 Örnekler ve açıklamalar `bilgiler.example.yml` içindedir.
 
