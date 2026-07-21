@@ -1,0 +1,37 @@
+Provanas AFK Bot — Özel Kullanım Lisansı
+Telif Hakkı (c) 2026 ProvanasWorks. Tüm hakları saklıdır.
+
+Bu yazılım ("Bot") ücretsiz sunulmaktadır; ancak açık kaynak DEĞİLDİR ve
+aşağıdaki koşullara tabidir.
+
+1. İZİN VERİLENLER
+   - Botu resmi kaynağından (github.com/provanasworks/afk-config ya da
+     resmi kurulum aracı) indirip kişisel amaçla çalıştırabilirsiniz.
+   - bilgiler.yml yapılandırma dosyasını kendi ihtiyacınıza göre
+     düzenleyebilirsiniz.
+
+2. YASAKLAR
+   Aşağıdakiler, sahibinin yazılı izni olmadan kesinlikle yasaktır:
+   - Botu veya herhangi bir parçasını kopyalamak, yeniden dağıtmak,
+     yayımlamak veya üçüncü kişilere iletmek (ücretli ya da ücretsiz),
+   - Satmak, kiralamak, bir hizmetin/paketin parçası olarak sunmak,
+   - Değiştirmek, türev çalışma üretmek,
+   - Tersine mühendislik yapmak, kaynak koda dönüştürmeye veya kod
+     karartmasını (obfuscation) çözmeye çalışmak.
+
+3. MÜLKİYET
+   Botun kaynak kodu kapalıdır ve tüm fikri mülkiyet hakları sahibine
+   aittir. Bu lisans size yalnızca sınırlı, devredilemez, geri alınabilir
+   bir kullanım izni verir; hiçbir mülkiyet hakkı devretmez.
+
+4. GARANTİ REDDİ
+   Bot "olduğu gibi" sunulur; kullanımından doğabilecek hiçbir zarardan
+   (hesap kaybı, sunucu cezası vb. dahil) sahibi sorumlu tutulamaz.
+   Botu kullandığınız sunucuların kurallarına uymak sizin
+   sorumluluğunuzdadır.
+
+5. SONA ERME
+   Bu koşullardan herhangi birinin ihlali halinde kullanım izniniz
+   kendiliğinden ve derhal sona erer.
+
+İletişim / izin talepleri: www.provanas.com

@@ -1,0 +1,57 @@
+# =====================================================================
+#   ____   ____    ___  __     __    _     _   _     _     ____
+#  |  _ \ |  _ \  / _ \ \ \   / /   / \   | \ | |   / \   / ___|
+#  | |_) || |_) || | | | \ \ / /   / _ \  |  \| |  / _ \  \___ \
+#  |  __/ |  _ < | |_| |  \ V /   / ___ \ | |\  | / ___ \  ___) |
+#  |_|    |_| \_\ \___/    \_/   /_/   \_\|_| \_|/_/   \_\|____/
+#
+#                  AFK Bot - Yapilandirma Dosyasi
+# =====================================================================
+#
+# Bu dosyayı "bilgiler.yml" adıyla kopyalayıp doldurun.
+# (calistir kurulum aracı server ve bots bölümlerini otomatik doldurur;
+#  commands/timing bölümleri şablondan aynen korunur.)
+
+server:
+  ip: sunucu.adresi.com
+  port: 25565
+  # "auto" = sürümü sunucudan otomatik algılar.
+  # İstenirse sürüm adı ("1.21.8", "26.2") ya da protokol numarası da yazılabilir. (önerilir)
+  version: auto
+
+bots:
+  # username ve password her zaman tırnak içinde yazın, şifrede özel
+  # karakter (#, :, ! vb.) olsa bile bozulmaz.
+  - username: "Oyuncu1"
+    password: "sifre123"
+    game:
+      mode: "vadi"      # /sv komutunda kullanılır; boş bırakılırsa gönderilmez
+      home: ""          # /home komutunda kullanılır; boş bırakılırsa gönderilmez
+  # İkinci bot için bu bloğu kopyalayın ya da sol taraftaki # işaretini kaldırın:
+  #- username: "Oyuncu2"
+  #  password: "sifre456"
+  #  game:
+  #    mode: "vadi"
+  #    home: "ev"
+
+# Girişte gönderilecek komut şablonları.
+# Bunları değiştirmeyin: {username} {password} {mode} {home}
+# Boş bırakılan komut hiç gönderilmez. Sıra: register -> login -> oyun modu -> home
+commands:
+  register: ""                  # ör: "/register {password} {password}" (sunucuya göre)
+  login: "/login {password}"
+  mode: "/sv {mode}"
+  home: "/home {home}"
+
+# Özellikler
+features:
+  # Bu desene uyan sohbet satırları ✉ FISILTI rozetiyle vurgulanır, oyun sohbetinde
+  # mesaj nasıl gönderiliyorsa onu yazın.
+  fisiltiRegex: "fısılda|whisper"
+
+# Zamanlamalar (saniye)
+timing:
+  loginDelaySec: 3      # oyuna girdikten kaç saniye sonra ilk komut
+  commandGapSec: 2      # ardışık komutlar arası bekleme
+  betweenBotsSec: 5     # botların başlatılma arası (hepsi aynı anda girmez, bu ayarı değiştirmemeniz önerilir)
+  reconnectSec: 15      # bağlantı kopunca yeniden deneme beklemesi (değiştirmemeniz önerilir)

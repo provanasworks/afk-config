@@ -1,0 +1,14 @@
+{
+  "name": "provanas-afk-bot",
+  "version": "2.0.0",
+  "description": "Minecraft AFK Bot | Provanas",
+  "main": "bot.cjs",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "start": "node bot.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
