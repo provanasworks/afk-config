@@ -50,8 +50,10 @@ features:
   fisiltiRegex: "fısılda|whisper"
 
 # Zamanlamalar (saniye)
+# Not: Sunucuların komut sınırlayıcıları (rate-limit) IP bazlı çalışır;
+# değerleri düşürmek "Please wait before next usage!" hatasına yol açar.
 timing:
-  loginDelaySec: 3      # oyuna girdikten kaç saniye sonra ilk komut
-  commandGapSec: 2      # ardışık komutlar arası bekleme
-  betweenBotsSec: 5     # botların başlatılma arası (hepsi aynı anda girmez, bu ayarı değiştirmemeniz önerilir)
-  reconnectSec: 15      # bağlantı kopunca yeniden deneme beklemesi (değiştirmemeniz önerilir)
+  loginDelaySec: 5      # oyuna girdikten kaç saniye sonra ilk komut
+  commandGapSec: 5      # ardışık komutlar arası bekleme
+  betweenBotsSec: 20    # botların başlatılma arası (hepsi aynı anda girmez, bu ayarı değiştirmemeniz önerilir)
+  reconnectSec: 20      # bağlantı kopunca yeniden deneme beklemesi (değiştirmemeniz önerilir)
